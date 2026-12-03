@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Editorial diagram representing Eco Transportation">
+  <defs>
+    <linearGradient id="bgEco" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3D1926" />
+      <stop offset="60%" stop-color="#542332" />
+      <stop offset="100%" stop-color="#3D1926" />
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C5A17E" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#F7EDE5" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#C5A17E" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgEco)" />
+
+  <!-- Frame -->
+  <rect x="44" y="44" width="712" height="512" fill="none" stroke="#C5A17E" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- Editorial horizon & transit arcs -->
+  <line x1="90" y1="410" x2="710" y2="410" stroke="#6B3645" stroke-width="1.5" />
+  <path d="M 130 410 Q 400 175 670 410" fill="none" stroke="url(#arcGrad)" stroke-width="2" />
+  <path d="M 190 410 Q 400 235 610 410" fill="none" stroke="#C5A17E" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 6" />
+
+  <!-- Stylized sustainable leaf-orbit emblem -->
+  <g transform="translate(400 278)">
+    <circle cx="0" cy="0" r="82" fill="none" stroke="#C5A17E" stroke-opacity="0.32" stroke-width="1" />
+    <path d="M 0 -54 C 36 -30 42 18 0 54 C -42 18 -36 -30 0 -54 Z" fill="#3D1926" fill-opacity="0.7" stroke="#F7EDE5" stroke-width="1.5" />
+    <line x1="0" y1="-44" x2="0" y2="46" stroke="#C5A17E" stroke-width="1.2" />
+    <line x1="0" y1="-8" x2="20" y2="-22" stroke="#C5A17E" stroke-width="1" />
+    <line x1="0" y1="12" x2="-20" y2="-4" stroke="#C5A17E" stroke-width="1" />
+  </g>
+
+  <!-- Route waypoints -->
+  <circle cx="130" cy="410" r="5" fill="#C5A17E" />
+  <circle cx="400" cy="410" r="6" fill="#F7EDE5" />
+  <circle cx="670" cy="410" r="5" fill="#C5A17E" />
+
+  <!-- Editorial caption -->
+  <text x="72" y="90" fill="#C5A17E" font-family="Raleway, sans-serif" font-size="13" letter-spacing="3.5" font-weight="600">SUSTAINABLE MOBILITY</text>
+  <text x="72" y="528" fill="#F7EDE5" font-family="Georgia, serif" font-size="22" letter-spacing="1" opacity="0.88">Project II — Eco Transportation</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Editorial diagram representing Laser Communication">
+  <defs>
+    <linearGradient id="bgLaser" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3D1926" />
+      <stop offset="55%" stop-color="#542332" />
+      <stop offset="100%" stop-color="#3D1926" />
+    </linearGradient>
+    <radialGradient id="beamGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7EDE5" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#C5A17E" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#542332" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="laserLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C5A17E" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#F7EDE5" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#C5A17E" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgLaser)" />
+
+  <!-- Subtle architectural editorial grid -->
+  <g stroke="#6B3645" stroke-width="1" opacity="0.45">
+    <line x1="120" y1="0" x2="120" y2="600" />
+    <line x1="400" y1="0" x2="400" y2="600" />
+    <line x1="680" y1="0" x2="680" y2="600" />
+    <line x1="0" y1="150" x2="800" y2="150" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="450" x2="800" y2="450" />
+  </g>
+
+  <!-- Outer framing -->
+  <rect x="44" y="44" width="712" height="512" fill="none" stroke="#C5A17E" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- Concentric optical lens rings -->
+  <circle cx="400" cy="300" r="185" fill="none" stroke="#C5A17E" stroke-opacity="0.22" stroke-width="1" />
+  <circle cx="400" cy="300" r="132" fill="none" stroke="#C5A17E" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="4 6" />
+  <circle cx="400" cy="300" r="76" fill="none" stroke="#F7EDE5" stroke-opacity="0.5" stroke-width="1" />
+
+  <!-- Optical transmission beam -->
+  <circle cx="400" cy="300" r="110" fill="url(#beamGlow)" />
+  <line x1="90" y1="300" x2="710" y2="300" stroke="url(#laserLine)" stroke-width="2.5" />
+  <line x1="140" y1="274" x2="660" y2="326" stroke="#C5A17E" stroke-opacity="0.45" stroke-width="1" />
+  <line x1="140" y1="326" x2="660" y2="274" stroke="#C5A17E" stroke-opacity="0.45" stroke-width="1" />
+
+  <!-- Emitter & Receiver nodes -->
+  <g fill="#3D1926" stroke="#C5A17E" stroke-width="1.5">
+    <rect x="110" y="276" width="48" height="48" rx="2" />
+    <rect x="642" y="276" width="48" height="48" rx="2" />
+  </g>
+  <circle cx="134" cy="300" r="6" fill="#F7EDE5" />
+  <circle cx="666" cy="300" r="6" fill="#F7EDE5" />
+  <circle cx="400" cy="300" r="8" fill="#F7EDE5" />
+
+  <!-- Editorial caption -->
+  <text x="72" y="90" fill="#C5A17E" font-family="Raleway, sans-serif" font-size="13" letter-spacing="3.5" font-weight="600">OPTICAL SIGNAL TRANSMISSION</text>
+  <text x="72" y="528" fill="#F7EDE5" font-family="Georgia, serif" font-size="22" letter-spacing="1" opacity="0.88">Project I — Laser Communication</text>
+</svg>

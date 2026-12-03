@@ -1,0 +1,515 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isha Tambe — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-burgundy': '#542332',
+        'dark-wine': '#3D1926',
+        'warm-ivory': '#F7EDE5',
+        'champagne': '#C5A17E',
+        'primary': '#542332',
+        'on-primary': '#F7EDE5',
+        'secondary': '#3D1926',
+        'on-secondary': '#F7EDE5',
+        'accent': '#C5A17E',
+        'on-accent': '#3D1926',
+        'surface': '#F7EDE5',
+        'on-surface': '#3D1926',
+        'surface-container-low': '#EFE2D7',
+        'surface-container': '#E7D6C8',
+        'surface-dark': '#542332',
+        'on-surface-dark': '#F7EDE5',
+        'surface-dark-secondary': '#3D1926',
+        'on-surface-dark-muted': '#E6C09B',
+        'outline': '#874D5D',
+        'outline-subtle': '#D6C2C5',
+        'outline-dark': '#6B3645',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Bodoni Moda"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Raleway:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .editorial-masthead {
+      font-size: clamp(2.85rem, 11.5vw, 10.25rem);
+      line-height: 0.88;
+      letter-spacing: 0.03em;
+    }
+  </style>
+</head>
+<body class="bg-deep-burgundy text-warm-ivory font-body antialiased selection:bg-champagne selection:text-dark-wine">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-deep-burgundy border-b border-outline-dark">
+      <nav aria-label="Primary Navigation" class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="font-display text-title-lg text-warm-ivory tracking-wider uppercase hover:text-champagne transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span data-design-text-token="title-lg">Isha Tambe</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <ul class="hidden md:flex items-center gap-gutter-xl">
+          <li>
+            <a href="#home" class="font-label text-label-sm uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="font-label text-label-sm uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="#education" class="font-label text-label-sm uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Education</span>
+            </a>
+          </li>
+          <li>
+            <a href="#skills" class="font-label text-label-sm uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Skills</span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects" class="font-label text-label-sm uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="font-label text-label-sm uppercase text-champagne hover:text-warm-ivory border-b border-champagne pb-0.5 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Contact</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-sm border border-outline-dark text-warm-ivory hover:border-champagne hover:text-champagne transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined" id="mobile-menu-icon">menu</span>
+        </button>
+      </nav>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden md:hidden bg-dark-wine border-t border-outline-dark px-gutter-lg py-gutter-lg">
+        <ul class="flex flex-col gap-gutter-md">
+          <li><a href="#home" class="mobile-nav-link block py-2 font-label text-label-lg uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link block py-2 font-label text-label-lg uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">About</a></li>
+          <li><a href="#education" class="mobile-nav-link block py-2 font-label text-label-lg uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link block py-2 font-label text-label-lg uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link block py-2 font-label text-label-lg uppercase text-warm-ivory hover:text-champagne transition-colors duration-state-change ease-state-change">Projects</a></li>
+          <li><a href="#contact" class="mobile-nav-link block py-2 font-label text-label-lg uppercase text-champagne hover:text-warm-ivory transition-colors duration-state-change ease-state-change">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Hero Section — Burgundy Editorial Magazine Cover -->
+      <section id="home" class="relative bg-deep-burgundy overflow-hidden pt-10 pb-16 md:pt-14 md:pb-24">
+        <div class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl relative">
+
+          <!-- Magazine Cover Masthead + Portrait Layering -->
+          <div class="relative flex flex-col items-center justify-center pt-4 md:pt-6">
+            <!-- Oversized Background Typography -->
+            <div aria-hidden="true" class="w-full text-center select-none pointer-events-none z-0 md:translate-y-8 lg:translate-y-12">
+              <span class="font-display font-bold uppercase text-warm-ivory editorial-masthead block opacity-95">
+                PORTFOLIO
+              </span>
+            </div>
+
+            <!-- Foreground Portrait overlapping PORTFOLIO -->
+            <div class="relative z-10 -mt-6 sm:-mt-10 md:-mt-16 lg:-mt-24 w-64 sm:w-72 md:w-80 lg:w-96">
+              <div class="relative border border-champagne/40 bg-dark-wine p-1.5 rounded-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBFZaZFjRUM9BeEjqmvrfPz7dvAyJH1zREDQl0nentJ6sXNbUZMsoIZpZmfB9stOIvMjHe6lUjRuqHY7j1_mcMSLaHb7v7OtugL3J7ipuu7EuTOY5exj8CNOaTNJkDEwCCN6NqPBYTIR0kzv7kuuKCZ_ghnvMm4gIqf7wR3Nx2iCDy1pLZ2BpFCXiZcpeQJ66Br1DNb0YN5KoQOVwQYeU3f5cUphjxUsM4RfCrEm_GHo8bL9Ld" alt="Editorial portrait of Isha Tambe, Computer Engineering student" class="w-full aspect-[3/4] object-cover object-top rounded-sm block">
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Nameplate, Subtitle, Intro & CTAs -->
+          <div class="relative z-20 mt-10 md:mt-12 max-w-2xl mx-auto text-center flex flex-col items-center gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-champagne">
+              Computer Engineering Student
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory tracking-wide uppercase text-balance">
+              ISHA TAMBE
+            </h1>
+
+            <div class="w-12 h-px bg-champagne my-1" aria-hidden="true"></div>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-warm-ivory text-pretty max-w-xl">
+              Exploring technology, creativity and ideas through continuous learning.
+            </p>
+
+            <div class="mt-4 flex flex-wrap items-center justify-center gap-gutter-md">
+              <!-- COMPONENT: button-primary-accent -->
+              <a href="#projects" data-component-id="button-primary-accent" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-champagne text-on-accent px-7 py-3.5 rounded-sm border border-champagne hover:bg-warm-ivory hover:border-warm-ivory focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-ivory transition-colors duration-state-change ease-state-change uppercase">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore My Work</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent text-on-primary px-7 py-3.5 rounded-sm border border-champagne hover:bg-champagne hover:text-on-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-ivory transition-colors duration-state-change ease-state-change uppercase">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Contact Me</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 2. About Me Section — Warm Ivory Editorial Spread -->
+      <section id="about" class="bg-surface text-on-surface py-16 md:py-24 border-t border-outline-subtle">
+        <div class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-outline">
+              Profile
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              About Me
+            </h2>
+            <div class="w-12 h-px bg-champagne mt-2" aria-hidden="true"></div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty max-w-prose">
+              I am a second-year Computer Engineering student at Shivajirao Jondhale College with a passion for technology, creativity and continuous learning. I have a foundational understanding of programming languages such as C, C++, Python and Java, along with web development technologies like HTML and CSS. I enjoy exploring new technologies, developing my technical abilities and turning creative ideas into practical projects. I believe in learning through experience, embracing challenges and continuously improving myself. My goal is to expand my knowledge, gain practical experience and grow into a skilled professional in the field of technology.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Education Section — Editorial Academic Card -->
+      <section id="education" class="bg-surface-container-low text-on-surface py-16 md:py-24 border-t border-outline-subtle">
+        <div class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-outline">
+              Academic Background
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              Education
+            </h2>
+            <div class="w-12 h-px bg-champagne mt-2" aria-hidden="true"></div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-subtle rounded-sm p-8 md:p-10 flex flex-col gap-6">
+              <header class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 border-b border-outline-subtle pb-5">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">
+                  Shivajirao Jondhale College
+                </h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">
+                  Second Year
+                </span>
+              </header>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-outline">
+                    Branch
+                  </span>
+                  <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">
+                    Computer Engineering
+                  </p>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-outline">
+                    Academic Year
+                  </span>
+                  <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">
+                    Second Year
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Skills Section — Minimal Editorial Typography Tags -->
+      <section id="skills" class="bg-surface text-on-surface py-16 md:py-24 border-t border-outline-subtle">
+        <div class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-outline">
+              Capabilities
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              Skills
+            </h2>
+            <div class="w-12 h-px bg-champagne mt-2" aria-hidden="true"></div>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <!-- Programming Languages -->
+            <div class="flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary border-b border-outline-subtle pb-3">
+                Programming Languages
+              </h3>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <div class="bg-surface-container-low border border-outline-subtle hover:border-primary rounded-sm px-5 py-4 transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">C</span>
+                </div>
+                <div class="bg-surface-container-low border border-outline-subtle hover:border-primary rounded-sm px-5 py-4 transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">C++</span>
+                </div>
+                <div class="bg-surface-container-low border border-outline-subtle hover:border-primary rounded-sm px-5 py-4 transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Python</span>
+                </div>
+                <div class="bg-surface-container-low border border-outline-subtle hover:border-primary rounded-sm px-5 py-4 transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Java</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Web Technologies -->
+            <div class="flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary border-b border-outline-subtle pb-3">
+                Web Technologies
+              </h3>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <div class="bg-surface-container-low border border-outline-subtle hover:border-primary rounded-sm px-5 py-4 transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">HTML</span>
+                </div>
+                <div class="bg-surface-container-low border border-outline-subtle hover:border-primary rounded-sm px-5 py-4 transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">CSS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Projects Section — Dark Wine Editorial Showcase -->
+      <section id="projects" class="bg-dark-wine text-warm-ivory py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-champagne">
+              Selected Works
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-warm-ivory text-balance">
+              Projects
+            </h2>
+            <div class="w-12 h-px bg-champagne mt-2" aria-hidden="true"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Project 1: Laser Communication -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-deep-burgundy border border-outline-dark hover:border-champagne transition-colors duration-state-change ease-state-change rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden border-b border-outline-dark">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCRhoQa5uBkbJ7u8Wd2xaP3jb7cWcPgFa4EQsAKDJfxsnsUn_sUrMsKIVSuoR0PyuzidUrJHq9pagA-lk0QvNbg1TwITnJWSU95nqMVo-XJtP6wuYqXy14jvvZWdULTr0-Dvqvn0ypim8lW5KZwL3TOEhdVEyfkf5uZA4EdeYzLgbzhH877rinh3hNIV4LZKtEhYgnxZFLF7Ec3lX1IZpYc_yqu7TMyY4D5-bn3fRqBekvn4O9AvTgw8w" alt="Editorial visual representing Laser Communication" class="w-full h-full object-cover hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+              <div class="p-8 flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-champagne">
+                    Project I
+                  </span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-warm-ivory">
+                    Laser Communication
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted text-pretty">
+                    A project exploring the concept of communication using laser technology.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Eco Transportation -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-deep-burgundy border border-outline-dark hover:border-champagne transition-colors duration-state-change ease-state-change rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden border-b border-outline-dark">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBF5SOsDLEbMHvO65LRrDiTifxF7qYvsTZjDG8o0EIT9c8wQyObgCvMrsNPNulwZTqBlg3e4VtttjWdIaR2dp1-Lys42Owcwwis7RWNqzRht58eVj-85xgx-JsWqj9L0S-qgW3bflmESMookJdfOL0_ferq1zxI5g8nmNs68GnWKmhWey8bFyYZFI4BFqQ8miq6pzu-8ls4PPpiOC_KeovJZDyRAa8lR8MeaoHhGesfu74_vzr9Kyx4PUcU5zI" alt="Editorial visual representing Eco Transportation" class="w-full h-full object-cover hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+              <div class="p-8 flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-champagne">
+                    Project II
+                  </span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-warm-ivory">
+                    Eco Transportation
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted text-pretty">
+                    A website-based project focused on eco-friendly transportation and promoting sustainable travel solutions.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact Section — Minimalist Warm Ivory Inquiry -->
+      <section id="contact" class="bg-surface text-on-surface py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-outline">
+              Inquiries
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              Let&#39;s Connect
+            </h2>
+            <div class="w-12 h-px bg-champagne" aria-hidden="true"></div>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty max-w-prose">
+              I welcome conversations around learning opportunities, collaborative projects, and ideas in technology and design. Send a note below to start a conversation.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="contact-form" class="bg-surface-container-low border border-outline-subtle rounded-sm p-8 md:p-10 flex flex-col gap-gutter-lg">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">Name</span>
+                <input type="text" name="name" required placeholder="Your name" class="w-full bg-surface border border-outline-subtle rounded-sm px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+              </label>
+
+              <!-- COMPONENT: input-field-email -->
+              <label data-component-id="input-field-email" data-component-type="input-field" data-component-variant="email" class="flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">Email</span>
+                <input type="email" name="email" required placeholder="Your email address" inputmode="email" class="w-full bg-surface border border-outline-subtle rounded-sm px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+              </label>
+
+              <label class="flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">Message</span>
+                <textarea name="message" rows="4" required placeholder="Write your message here" class="w-full bg-surface border border-outline-subtle rounded-sm px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change ease-state-change"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-2">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center bg-primary text-on-primary px-8 py-3.5 rounded-sm border border-primary hover:bg-secondary hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne transition-colors duration-state-change ease-state-change uppercase cursor-pointer">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Send Message</span>
+                </button>
+
+                <p id="form-confirmation" class="hidden font-body text-body-md text-primary" role="status">
+                  Thank you for your message. I will respond shortly.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-dark-wine text-warm-ivory border-t border-outline-dark py-10">
+      <div class="max-w-6xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span data-design-text-token="title-lg" class="font-display text-title-lg text-warm-ivory tracking-wider uppercase">
+          Isha Tambe
+        </span>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-champagne text-center sm:text-right">
+          Computer Engineering — Shivajirao Jondhale College
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var icon = document.getElementById('mobile-menu-icon');
+      if (toggle && drawer && icon) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          icon.textContent = isHidden ? 'close' : 'menu';
+        });
+        var links = drawer.querySelectorAll('.mobile-nav-link');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+            icon.textContent = 'menu';
+          });
+        });
+      }
+
+      var form = document.getElementById('contact-form');
+      var confirmation = document.getElementById('form-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          confirmation.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

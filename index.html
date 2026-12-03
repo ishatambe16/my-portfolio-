@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isha Tambe — Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Isha Tambe, second-year Computer Engineering student at Shivajirao Jondhale College — exploring technology, creativity, and ideas through continuous learning."
+  />
+  <meta name="author" content="Isha Tambe" />
+  <meta name="theme-color" content="#542332" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Isha Tambe — Portfolio" />
+  <meta
+    property="og:description"
+    content="Portfolio of Isha Tambe, Computer Engineering student at Shivajirao Jondhale College — showcasing projects in Laser Communication and Eco Transportation."
+  />
+  <meta property="og:image" content="frames/ezgif-frame-030.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Isha Tambe — Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Portfolio of Isha Tambe, Computer Engineering student at Shivajirao Jondhale College."
+  />
+  <meta name="twitter:image" content="frames/ezgif-frame-030.jpg" />
+
+  <!-- Inline SVG Favicon (prevents 404 console errors) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23542332'/%3E%3Crect x='4' y='4' width='56' height='56' rx='4' fill='none' stroke='%23C5A17E' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F7EDE5' font-family='Georgia,serif' font-size='26' font-weight='700' letter-spacing='1'%3EIT%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Preload first hero frame for immediate paint -->
+  <link rel="preload" as="image" href="frames/ezgif-frame-001.jpg" fetchpriority="high" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=JetBrains+Mono:wght@400;500&family=Raleway:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="site-body">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Hairline Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress-fill" class="scroll-progress-fill"></div>
+  </div>
+
+  <div class="site-shell">
+    <!-- Navigation Bar -->
+    <header class="site-header">
+      <nav aria-label="Primary Navigation" class="container nav-inner">
+        <a href="#home" class="brand-mark">Isha Tambe</a>
+
+        <!-- Desktop Links -->
+        <ul class="nav-desktop">
+          <li><a href="#home" class="nav-link is-active" data-nav-link="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav-link="about">About</a></li>
+          <li><a href="#education" class="nav-link" data-nav-link="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-nav-link="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-nav-link="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-link-cta" data-nav-link="contact">Contact</a></li>
+        </ul>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-toggle"
+          class="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg id="mobile-icon-menu" class="menu-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg id="mobile-icon-close" class="menu-svg is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </nav>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+        <ul class="mobile-drawer-list">
+          <li><a href="#home" class="mobile-nav-link is-active" data-nav-link="home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-nav-link="about">About</a></li>
+          <li><a href="#education" class="mobile-nav-link" data-nav-link="education">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-nav-link="skills">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-nav-link="projects">Projects</a></li>
+          <li><a href="#contact" class="mobile-nav-link mobile-nav-link-accent" data-nav-link="contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <!-- 1. Full-screen cinematic hero: 30 supplied frames contain the portrait + PORTFOLIO artwork -->
+      <section id="home" class="hero-section" aria-label="Hero introduction">
+        <div class="hero-stage">
+          <div class="hero-video-layer" aria-hidden="true">
+            <img
+              src="frames/ezgif-frame-001.jpg"
+              alt=""
+              class="hero-poster-img"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <canvas id="hero-bg-canvas" class="hero-bg-media"></canvas>
+          </div>
+          <div class="hero-dark-overlay" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content container">
+          <div class="hero-copy">
+            <span class="hero-kicker hero-reveal hero-reveal-1">Computer Engineering Student</span>
+            <h1 class="hero-title hero-reveal hero-reveal-2">ISHA TAMBE</h1>
+            <div class="editorial-rule editorial-rule-center hero-reveal hero-reveal-3" aria-hidden="true"></div>
+            <p class="hero-subtitle hero-reveal hero-reveal-4">
+              Exploring technology, creativity and ideas through continuous learning.
+            </p>
+            <div class="hero-actions hero-reveal hero-reveal-5">
+              <a href="#projects" class="btn btn-primary editorial-btn-primary">Explore My Work</a>
+              <a href="#contact" class="btn btn-secondary editorial-btn-secondary">Contact Me</a>
+            </div>
+          </div>
+
+          <a href="#about" class="hero-scroll-note hero-reveal hero-reveal-6" aria-label="Scroll to About Me section">
+            <span>Scroll to explore</span>
+            <span class="hero-scroll-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. About Me Section — Warm Ivory Editorial Spread -->
+      <section id="about" class="section section-ivory">
+        <div class="container section-grid">
+          <div class="section-heading-col" data-reveal>
+            <span class="section-eyebrow">Profile</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="editorial-rule reveal-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="section-body-col about-prose" data-reveal data-reveal-delay="80">
+            <p class="body-lg">
+              I am a second-year Computer Engineering student at Shivajirao Jondhale College with a passion for technology, creativity and continuous learning. I have a foundational understanding of programming languages such as C, C++, Python and Java, along with web development technologies like HTML and CSS.
+            </p>
+            <p class="body-lg">
+              I enjoy exploring new technologies, developing my technical abilities and turning creative ideas into practical projects. I believe in learning through experience, embracing challenges and continuously improving myself. My goal is to expand my knowledge, gain practical experience and grow into a skilled professional in the field of technology.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Education Section — Editorial Academic Card -->
+      <section id="education" class="section section-ivory-low">
+        <div class="container section-grid">
+          <div class="section-heading-col" data-reveal>
+            <span class="section-eyebrow">Academic Background</span>
+            <h2 class="section-title">Education</h2>
+            <div class="editorial-rule reveal-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="section-body-col" data-reveal data-reveal-delay="80">
+            <article class="editorial-card education-card">
+              <header class="education-card-header">
+                <h3 class="card-title">Shivajirao Jondhale College</h3>
+                <span class="mono-badge">Ongoing</span>
+              </header>
+
+              <div class="education-meta-grid">
+                <div class="meta-item">
+                  <span class="meta-label">Branch</span>
+                  <p class="meta-value">Computer Engineering</p>
+                </div>
+
+                <div class="meta-item">
+                  <span class="meta-label">Academic Year</span>
+                  <p class="meta-value">Second Year</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Skills Section — Minimal Editorial Typography Tags -->
+      <section id="skills" class="section section-ivory">
+        <div class="container section-grid">
+          <div class="section-heading-col" data-reveal>
+            <span class="section-eyebrow">Capabilities</span>
+            <h2 class="section-title">Skills</h2>
+            <div class="editorial-rule reveal-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="section-body-col skills-columns">
+            <!-- Programming Languages -->
+            <div class="skill-group" data-reveal data-reveal-delay="60">
+              <h3 class="skill-group-title">Programming Languages</h3>
+              <ul class="skill-grid">
+                <li class="skill-tile">
+                  <span class="skill-index" aria-hidden="true">01</span>
+                  <span class="skill-name">C</span>
+                </li>
+                <li class="skill-tile">
+                  <span class="skill-index" aria-hidden="true">02</span>
+                  <span class="skill-name">C++</span>
+                </li>
+                <li class="skill-tile">
+                  <span class="skill-index" aria-hidden="true">03</span>
+                  <span class="skill-name">Python</span>
+                </li>
+                <li class="skill-tile">
+                  <span class="skill-index" aria-hidden="true">04</span>
+                  <span class="skill-name">Java</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Web Technologies -->
+            <div class="skill-group" data-reveal data-reveal-delay="140">
+              <h3 class="skill-group-title">Web Technologies</h3>
+              <ul class="skill-grid">
+                <li class="skill-tile">
+                  <span class="skill-index" aria-hidden="true">01</span>
+                  <span class="skill-name">HTML</span>
+                </li>
+                <li class="skill-tile">
+                  <span class="skill-index" aria-hidden="true">02</span>
+                  <span class="skill-name">CSS</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Projects Section — Dark Wine Editorial Showcase -->
+      <section id="projects" class="section section-wine">
+        <div class="container projects-wrapper">
+          <div class="section-heading-col" data-reveal>
+            <span class="section-eyebrow section-eyebrow-champagne">Selected Works</span>
+            <h2 class="section-title section-title-light">Projects</h2>
+            <div class="editorial-rule reveal-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: Laser Communication -->
+            <article class="project-card" data-reveal data-reveal-delay="60">
+              <div class="project-card-media">
+                <img
+                  src="assets/project-laser.svg"
+                  alt="Editorial diagram representing Laser Communication"
+                  class="project-card-img"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-card-body">
+                <div class="project-card-header">
+                  <span class="project-index">Project I</span>
+                  <span class="project-tag">Technology Concept</span>
+                </div>
+                <h3 class="project-title">Laser Communication</h3>
+                <p class="project-description">
+                  A project exploring the concept of communication using laser technology.
+                </p>
+              </div>
+            </article>
+
+            <!-- Project 2: Eco Transportation -->
+            <article class="project-card" data-reveal data-reveal-delay="140">
+              <div class="project-card-media">
+                <img
+                  src="assets/project-eco.svg"
+                  alt="Editorial diagram representing Eco Transportation"
+                  class="project-card-img"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-card-body">
+                <div class="project-card-header">
+                  <span class="project-index">Project II</span>
+                  <span class="project-tag">Web-Based Project</span>
+                </div>
+                <h3 class="project-title">Eco Transportation</h3>
+                <p class="project-description">
+                  A website-based project focused on eco-friendly transportation and promoting sustainable travel solutions.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact Section — Minimalist Warm Ivory Inquiry -->
+      <section id="contact" class="section section-ivory">
+        <div class="container contact-grid">
+          <div class="contact-intro" data-reveal>
+            <span class="section-eyebrow">Inquiries</span>
+            <h2 class="section-title">Let&#39;s Connect</h2>
+            <div class="editorial-rule reveal-rule" aria-hidden="true"></div>
+            <p class="body-lg contact-copy">
+              I welcome conversations around learning opportunities, collaborative projects, and ideas in technology and design. Send a note below to start a conversation.
+            </p>
+          </div>
+
+          <div class="contact-form-col" data-reveal data-reveal-delay="80">
+            <!-- To receive real emails on GitHub Pages, add action="https://formspree.io/f/YOUR_FORM_ID" method="POST" -->
+            <form id="contact-form" class="contact-form" novalidate>
+              <label class="form-field">
+                <span class="field-label">Name</span>
+                <input
+                  type="text"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  placeholder="Your name"
+                  class="field-input"
+                />
+              </label>
+
+              <label class="form-field">
+                <span class="field-label">Email</span>
+                <input
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  placeholder="Your email address"
+                  inputmode="email"
+                  class="field-input"
+                />
+              </label>
+
+              <label class="form-field">
+                <span class="field-label">Message</span>
+                <textarea
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Write your message here"
+                  class="field-input field-textarea"
+                ></textarea>
+              </label>
+
+              <div class="form-footer">
+                <button type="submit" id="contact-submit-btn" class="btn btn-dark editorial-btn-dark">
+                  Send Message
+                </button>
+
+                <p id="form-confirmation" class="form-status is-hidden" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand-block">
+          <span class="footer-brand">Isha Tambe</span>
+          <p class="footer-meta">Computer Engineering — Shivajirao Jondhale College</p>
+        </div>
+        <a href="#home" class="footer-top-link" aria-label="Back to top">Back to top ↑</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

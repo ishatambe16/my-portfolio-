@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Scroll Experience</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Preloader -->
+  <div id="preloader" class="preloader" aria-live="polite">
+    <div class="preloader-inner">
+      <div class="preloader-bar-track">
+        <div id="preloader-bar" class="preloader-bar-fill"></div>
+      </div>
+      <span id="preloader-text" class="preloader-text">Loading 0%</span>
+    </div>
+  </div>
+
+  <!-- Full-Screen Scroll Stage -->
+  <main id="scroll-stage" class="scroll-stage">
+    <div class="sticky-viewport">
+      <canvas id="sequence-canvas" aria-label="Full-screen portfolio scroll animation"></canvas>
+
+      <!-- Top Hairline Progress Indicator -->
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <!-- Initial Scroll Prompt (fades out once scrolling starts) -->
+      <div id="scroll-cue" class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue-label">Scroll</span>
+        <span class="scroll-cue-line"></span>
+      </div>
+
+      <!-- Minimal Bottom-Right HUD -->
+      <div class="hud-corner">
+        <span id="frame-counter" class="frame-counter">01 / 30</span>
+        <button id="fullscreen-btn" class="hud-btn" type="button" aria-label="Toggle fullscreen" title="Toggle fullscreen">
+          ⛶
+        </button>
+        <button id="back-to-top" class="back-to-top" type="button" aria-label="Scroll back to top">
+          Top ↑
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
